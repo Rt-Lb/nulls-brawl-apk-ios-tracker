@@ -10,10 +10,10 @@ An updated version matrix, technical compatibility reference, and installation d
 
 | Server Name | Latest Version | Supported Platforms | Updated Date | Direct Page & Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Nulls Brawl** | `v70.757` | Android APK / iOS iPA | `09-Nov-2026` | [Nulls Brawl v70.888 Download (APK & iOS iPA)](https://nullsmod.com/nulls-brawl/) |
-| **BSD Brawl** | `v70.757` | Android APK / iOS iPA | `09-Nov-2026` | [BSD Brawl v70.888 Download (APK & iOS iPA)](https://nullsmod.com/bsd-brawl/) |
+| **Nulls Brawl** | `v70.757` | Android APK / iOS iPA | `20-Nov-2026` | [Nulls Brawl v70.888 Download (APK & iOS iPA)](https://nullsmod.com/nulls-brawl/) |
+| **BSD Brawl** | `v70.757` | Android APK / iOS iPA | `20-Nov-2026` | [BSD Brawl v70.888 Download (APK & iOS iPA)](https://nullsmod.com/bsd-brawl/) |
 | **Magic Brawl** | `v54.243` | Android APK / iOS iPA | `09-Nov-2026` | [Magic Brawl v54.243 Download (APK & iOS iPA)](https://nullsmod.com/magic-brawl/) |
-| **Nulls Clash** | `v18.647.5` | Android APK / iOS iPA | `09-Nov-2026` | [Nulls Clash v19.32.4 Download (APK & iOS iPA)](https://nullsmod.com/nulls-clash/) |
+| **Nulls Clash** | `v18.647.5` | Android APK / iOS iPA | `16-Nov-2026` | [Nulls Clash v19.32.4 Download (APK & iOS iPA)](https://nullsmod.com/nulls-clash/) |
 | **Nulls Royale** | `v16.635.7` | Android APK / iOS iPA | `09-Nov-2026` | [Nulls Royale v16.635.7 Download (APK & iOS iPA)](https://nullsmod.com/nulls-royale/) |
 | **Retro Brawl** | `v12.187` | Android APK | `09-Nov-2026` | [Retro Brawl v12.187 APK Download for Android](https://nullsmod.com/retro-brawl/) |
 
